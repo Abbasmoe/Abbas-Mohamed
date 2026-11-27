@@ -1,7 +1,7 @@
 ---
 title: 'Employment Agency Template – Job Placement Platform'
 description: 'This is a commercial template for a job placement platform built with Nuxt 3, Tailwind CSS, and DaisyUI. The content is placeholder and customizable for your business needs.'
-date: 20.08.2025
+date: '2025-08-20'
 tags: [nuxt3, vue, tailwindcss, daisyui, job-platform, commercial-template]
 image: employment-agency-template-screenshot.webp
 imageAlt: Employment Agency Template preview

@@ -1,7 +1,7 @@
 ---
 title: 'My Personal Website – Portfolio, Blog & Projects'
 description: 'This is my personal website built with Nuxt 3, Tailwind CSS, and DaisyUI. It includes my blog, portfolio, and side projects in one place.'
-date: 18.09.2024
+date: '2024-09-18'
 tags: [nuxt3, vue, tailwindcss, daisyui, personal-website, portfolio]
 image: my-website-screenshot.webp
 imageAlt: Portfolio website preview

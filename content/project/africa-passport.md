@@ -1,7 +1,7 @@
 ---
 title: 'Africa Passports – The Future of a United Africa'
 description: 'Africa Passports is an interactive platform visualizing the concept of a united Africa with one passport. Explore mobility, unity, and progress across the continent.'
-date: 18.09.2025
+date: '2025-09-18'
 tags: [nuxt3, vue, tailwindcss, africa-passports, unity, digital-passport]
 image: africa-passports-screenshot.webp
 imageAlt: Africa Passports interactive platform preview

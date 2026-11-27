@@ -14,7 +14,7 @@
       <p class="text-sm opacity-80 md:text-base max-w-2xl">{{ project.description }}</p>
       <div class="mt-2 flex flex-wrap items-center gap-2">
         <span class="badge badge-secondary">
-          {{ project.date }}
+          {{ project.date.split('-').reverse().join('.') }}
         </span>
         <span
           v-for="tag in project.tags"

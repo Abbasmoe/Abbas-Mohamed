@@ -67,6 +67,6 @@ definePageMeta({
 
 const contentListQuery: QueryBuilderParams = {
   path: '/project',
-  sort: [{ date: -1, $numeric: true }],
+  sort: [{ date: -1 }],
 }
 </script>

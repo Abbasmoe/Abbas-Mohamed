@@ -1,7 +1,7 @@
 ---
 title: 'University Projects Archive – Design & Development'
 description: 'A collection of web development projects created alongside my university studies. These projects focus on UI redesigns, personal branding, and skill enhancement.'
-date: 01.12.2020
+date: '2020-12-01'
 tags: [vue2, html, css, javascript, ui-redesign, university, surge.sh]
 image: university-archive-screenshot.webp
 imageAlt: Preview of university web projects and UI redesigns

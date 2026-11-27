@@ -1,7 +1,7 @@
 ---
 title: 'Nuxt GQL Pulse – GraphQL Monitoring Module for Nuxt'
 description: 'A lightweight Nuxt module for monitoring and visualizing GraphQL requests in real-time, helping developers debug and optimize API interactions.'
-date: 28.09.2025
+date: '2025-09-28'
 tags: [nuxt, nuxt3, graphql, monitoring, frontend, module]
 image: nuxt-gql-pulse-screenshot.webp
 imageAlt: Nuxt GQL Pulse Logo
